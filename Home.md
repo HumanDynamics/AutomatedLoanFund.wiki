@@ -1,4 +1,10 @@
 Welcome to the AutomatedLoanFund wiki!
+## Plan
+
+* Focus in on the method of contract creation
+** 
+* Utilizing github and git as the main method of datastore among the parties involved
+* Making use of github's webhooks feature to 
 
 ## Basic Approach
 
