@@ -10,6 +10,7 @@ The following functionality is envisoned for this PoC:
 * small chrome extension to enable users to sign the loan contract file
 * jwot or verified claims as options for standards for signed file
 * expore using schema.org "ChooseAction" as syntax and approach for "sign this" message
+* want to put hash of contract and final legal notice on loan onto blockchain (maybe Tiereon API?)
 
 ## Diagraming
 
