@@ -1,10 +1,15 @@
 Welcome to the AutomatedLoanFund wiki!
 ## Plan
 
-* Focus in on the method of contract creation
-** 
-* Utilizing github and git as the main method of datastore among the parties involved
-* Making use of github's webhooks feature to 
+* Contract creation will involve generating a specialized jwot utilizing http://schema.org/Offer json-ld
+* Utilize blockstack's onename to make the tie in of a public/private key pair to an email, with which we make links to github and paypal.
+* Utilize schema.org "ChooseAction" as the syntax for approaching signing the contract with a private key 
+* Signing will be done through a chrome extension that will act as a keychain.
+* Utilizing github and git as the main method of datastore among the parties involved through webhooks
+* We can also store some of the info on a blockchain just as a means of exploration.
+* Contract should feed in to an automated system, that will send emails as means of notice. (https://nodemailer.com/)
+* Integrate a payment system like paypal on top to do things like invoicing, and prototype the actual payments.
+
 
 ## Basic Approach
 
