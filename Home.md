@@ -28,3 +28,5 @@ The following functionality is envisoned for this PoC:
 In general, we'll use draw.io as the tool and use the following conventions when diagramming: http://www.conceptdraw.com/examples/flowchart-symbols  
 
 Also, see: https://en.wikipedia.org/wiki/Flowchart
+
+The general context surrounding this loan fund automation research project can be found here: https://github.com/HumanDynamics/RevolvingLoanHack/wiki/Key-Revolving-Loan-Fund-Automation-Process-and-Example-Resources
