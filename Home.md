@@ -1,7 +1,7 @@
 Welcome to the AutomatedLoanFund wiki!
 ## Plan
 
-* Contract creation will involve generating a specialized jwot utilizing http://schema.org/Offer json-ld  (for purposes of a workable starting point, we can use this placeholder JSON format loan contract [here](https://github.com/HumanDynamics/AutomatedLoanFund/blob/master/legal/loan-contract-promissory-note.md).  Glance for reference only the comprehensive commercial template examples of this [loan offer](https://www.pandadoc.com/bank-loan-proposal-template) and this [loan contract](https://www.pandadoc.com/financial-services-proposal-templates) by PandaDocs)
+* Contract creation will involve generating a specialized jwot utilizing http://schema.org/Offer json-ld  (for purposes of a workable starting point, we can use this placeholder JSON format loan contract [here](https://github.com/HumanDynamics/AutomatedLoanFund/blob/master/legal/loan-contract-promissory-note.md).  Glance for reference only the Docracy sample [here](http://www.docracy.com/0cvsus6g5vp/promissory-note-ppdd) and commercial template examples of this [loan offer](https://www.pandadoc.com/bank-loan-proposal-template) and this [loan contract](https://www.pandadoc.com/financial-services-proposal-templates) by PandaDocs)
 * Utilize blockstack's onename to make the tie in of a public/private key pair to an email, with which we make links to github and paypal.
 * Utilize schema.org "ChooseAction" as the syntax for approaching signing the contract with a private key 
 * Signing will be done through a chrome extension that will act like a keychain.(Lastpass?)
