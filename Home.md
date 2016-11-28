@@ -14,7 +14,7 @@ Welcome to the AutomatedLoanFund wiki!
 ## Basic Approach
 
 The following functionality is envisoned for this PoC:  
-* cryptographic multi-sig on legally enforceable contract
+* cryptographic multi-sig on legally enforceable contract (this could be based on OpenGPG key of each user/borrower/member perhaps leveraging https://github.com/openpgpjs/openpgpjs via a web app)
 * container within which the contract record, in each state, exists
 * web-hooks and github for data store (alt was other pubsub and containers to come)
 * blockstack identities, and integrate at the CLI
