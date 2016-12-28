@@ -1,4 +1,5 @@
 Welcome to the AutomatedLoanFund wiki!
+
 ## Plan
 
 * Contract creation will involve generating a specialized jwot utilizing http://schema.org/Offer json-ld  (for purposes of a workable starting point, we can use [this approach](https://github.com/HumanDynamics/AutomatedLoanFund/blob/master/legal/loan-contract-promissory-note-alt1.json) or [this second alternative](https://github.com/HumanDynamics/AutomatedLoanFund/blob/master/legal/loan-contract-promissory-note-alt2.json) alternative JSON format loan contract.  
@@ -22,6 +23,10 @@ The following functionality is envisoned for this PoC:
 * jwot or verified claims as options for standards for signed file
 * expore using schema.org "ChooseAction" as syntax and approach for "sign this" message
 * want to put hash of contract and final legal notice on loan onto blockchain (maybe Tiereon API?)
+
+## Signing Flow:
+
+* See: https://github.com/HumanDynamics/AutomatedLoanFund/blob/master/signing-flow.md
 
 ## Diagraming
 
