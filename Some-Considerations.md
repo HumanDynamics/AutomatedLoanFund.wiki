@@ -1,2 +1,2 @@
-Levels of Security:
+# **Levels of Security:**
 By handing off the hosting of the containerized keys to third party entities, we relinquish some level of control to the keys in exchange for legal recourse. In theory people should be able to host the containerized keys themselves which means that they are directly responsible for it. This is an interesting point because it makes it easier for end users to exchange a level of security for more personal responsibility over their keys. I think this extends the usability for general public because people who are not as concerned over the idea of physically storing their online identity can still do so while allowing for people who do to still interact with any system that utilize the containerized keys.
